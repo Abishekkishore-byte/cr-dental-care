@@ -1,0 +1,36 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="CR Dental Care logo">
+  <defs>
+    <radialGradient id="disc" cx="42%" cy="34%" r="78%">
+      <stop offset="0%" stop-color="#c8161f"/>
+      <stop offset="55%" stop-color="#a5101a"/>
+      <stop offset="100%" stop-color="#7f0c14"/>
+    </radialGradient>
+    <linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.20"/>
+      <stop offset="42%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="rightHalf"><rect x="100" y="56" width="52" height="92"/></clipPath>
+  </defs>
+
+  <!-- red acrylic disc -->
+  <circle cx="100" cy="100" r="96" fill="url(#disc)"/>
+  <circle cx="100" cy="100" r="96" fill="url(#gloss)"/>
+
+  <!-- broken inner ring (dial motif) -->
+  <circle cx="100" cy="100" r="71" fill="none" stroke="#efe3cc" stroke-width="2.6"
+          stroke-linecap="round" stroke-dasharray="150 14 96 14 60 14"
+          transform="rotate(-38 100 100)"/>
+
+  <!-- tooth: right half filled, left half outlined, splayed roots + highlight (as on the sign) -->
+  <path d="M100 64 C90 63 79 63 73 73 C68 82 70 93 73 104 C75 113 74 128 82 128 C88 129 88 117 91 110 C93 106 96 105 100 105 C104 105 107 106 109 110 C112 117 112 129 118 128 C126 127 125 113 127 104 C130 93 132 82 127 73 C121 63 110 63 100 64 Z"
+    fill="#efe3cc" clip-path="url(#rightHalf)"/>
+  <path d="M100 64 C90 63 79 63 73 73 C68 82 70 93 73 104 C75 113 74 128 82 128 C88 129 88 117 91 110 C93 106 96 105 100 105 C104 105 107 106 109 110 C112 117 112 129 118 128 C126 127 125 113 127 104 C130 93 132 82 127 73 C121 63 110 63 100 64 Z"
+    fill="none" stroke="#efe3cc" stroke-width="4" stroke-linejoin="round"/>
+  <line x1="100" y1="66" x2="100" y2="106" stroke="#efe3cc" stroke-width="3.4" stroke-linecap="round"/>
+  <path d="M93 72 C86 74 82 80 83 89" fill="none" stroke="#efe3cc" stroke-width="2.6" stroke-linecap="round"/>
+
+  <!-- wordmark -->
+  <text x="100" y="164" text-anchor="middle"
+        font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-weight="600"
+        font-size="30" letter-spacing="4" fill="#efe3cc">CR</text>
+</svg>

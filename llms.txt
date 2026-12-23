@@ -1,0 +1,35 @@
+# CR Dental Care
+
+> Dental clinic with one location in Alapakkam (Astalakshmi Nagar), Chennai, Tamil Nadu, India. Treatments include dental implants, root canal treatment, braces and clear aligners, crowns/bridges/dentures, teeth whitening, children's dentistry, emergency dental care and routine check-ups. Rated 4.9 on Google.
+
+## Facts
+- Doctor: Dr. C. Vijai Krishnan, MDS — Oral & Maxillofacial Prosthodontist & Implantologist
+- Hours: Monday–Saturday 9:30 AM–9:00 PM; Sunday by appointment
+- Booking: website form (opens WhatsApp), phone 044-4862 5553, or WhatsApp 90876 25553
+- CR Dental Care — Alapakkam: #9, Plot No.100, 1st Main Road, Astalakshmi Nagar, Alapakkam, Chennai, Tamil Nadu 600116 · 044-4862 5553
+
+## Treatments
+- [Dental Implants](https://cr-dental-care.vercel.app/treatments/dental-implants-chennai/): Fixed, natural-looking replacement for missing teeth, planned by an implantologist.
+- [Root Canal Treatment](https://cr-dental-care.vercel.app/treatments/root-canal-treatment-chennai/): Save a painful, infected tooth instead of removing it — comfortably.
+- [Braces & Aligners](https://cr-dental-care.vercel.app/treatments/braces-and-clear-aligners-chennai/): Straighten teeth and correct your bite — for teens and adults.
+- [Crowns, Bridges & Dentures](https://cr-dental-care.vercel.app/treatments/crowns-bridges-dentures-chennai/): Prosthodontic care — repair, replace and rebuild teeth, up to full-mouth rehabilitation.
+- [Teeth Whitening](https://cr-dental-care.vercel.app/treatments/teeth-whitening-chennai/): Professional whitening to lift stains safely.
+- [Kids' Dentistry](https://cr-dental-care.vercel.app/treatments/kids-dentistry-chennai/): Gentle, patient dental care that keeps children relaxed.
+- [Emergency Dental Care](https://cr-dental-care.vercel.app/treatments/emergency-dentist-chennai/): Sudden tooth pain, swelling or injury? Call us — we'll guide you quickly.
+- [Check-ups & Cleaning](https://cr-dental-care.vercel.app/treatments/dental-checkup-cleaning-chennai/): Prevent problems early with scaling, polishing and regular exams.
+
+## Guides
+- [How to choose the best dental clinic in Alapakkam](https://cr-dental-care.vercel.app/best-dental-clinic-alapakkam/)
+
+## Areas served
+- [Dental clinic in Alapakkam](https://cr-dental-care.vercel.app/areas/alapakkam/)
+- [Dental clinic in Maduravoyal](https://cr-dental-care.vercel.app/areas/maduravoyal/)
+- [Dental clinic in Porur](https://cr-dental-care.vercel.app/areas/porur/)
+- [Dental clinic in Valasaravakkam](https://cr-dental-care.vercel.app/areas/valasaravakkam/)
+- [Dental clinic in Vanagaram](https://cr-dental-care.vercel.app/areas/vanagaram/)
+- [Dental clinic in Ayanambakkam](https://cr-dental-care.vercel.app/areas/ayanambakkam/)
+- [Dental clinic in Karambakkam](https://cr-dental-care.vercel.app/areas/karambakkam/)
+
+## Optional
+- [Home](https://cr-dental-care.vercel.app/)
+- [Sitemap](https://cr-dental-care.vercel.app/sitemap.xml)
